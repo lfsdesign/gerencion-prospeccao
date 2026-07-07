@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Motor de Vendas - Gerencion</title>
+    <style>
+        /* Estilo para manter a identidade do Gerencion */
+        body { 
+            background-color: #060E1E; 
+            color: #FFFFFF; 
+            font-family: sans-serif; 
+            margin: 0; 
+            padding: 20px; 
+        }
+        .container { 
+            max-width: 600px; 
+            margin: 0 auto; 
+            background-color: #1E293B; 
+            padding: 20px; 
+            border-radius: 12px; 
+            border: 1px solid #F59E0B;
+        }
+        h1 { color: #F59E0B; text-align: center; }
+        input, select { 
+            width: 100%; 
+            padding: 10px; 
+            margin: 10px 0; 
+            background: #060E1E; 
+            border: 1px solid #475569; 
+            color: white; 
+            border-radius: 5px; 
+        }
+        button { 
+            width: 100%; 
+            padding: 12px; 
+            background-color: #F59E0B; 
+            border: none; 
+            border-radius: 5px; 
+            cursor: pointer; 
+            font-weight: bold; 
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Nova Prospecção</h1>
+    <input type="text" id="nomeEmpresa" placeholder="Nome da Empresa">
+    <input type="text" id="telefone" placeholder="Telefone de Contato">
+    <select id="status">
+        <option value="prospectando">Prospectando</option>
+        <option value="visita">Visita Agendada</option>
+    </select>
+    <button onclick="salvarLead()">Salvar Lead</button>
+</div>
+
+<script>
+    function salvarLead() {
+        alert("Lead salvo com sucesso! (Por enquanto, apenas um teste)");
+    }
+</script>
+
+</body>
+</html>
